@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tài liệu tập huấn 01 ngày: Livestream bán hàng trên TikTok dành cho HTX, chủ thể OCOP và hộ kinh doanh." />
+  <title>TikTok LIVE cho Hợp tác xã</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="progressBar"></div>
+
+  <header class="hero" id="top">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <span class="eyebrow">TÀI LIỆU TẬP HUẤN 01 NGÀY</span>
+      <h1>LIVESTREAM BÁN HÀNG TRÊN TIKTOK</h1>
+      <p class="hero-sub">Dành cho Hợp tác xã • Chủ thể OCOP • Hộ kinh doanh • Cơ sở sản xuất</p>
+      <div class="hero-actions">
+        <a href="#lich-hoc" class="btn primary">Bắt đầu học</a>
+        <button class="btn ghost" id="openMenuBtn">Mục lục</button>
+      </div>
+      <div class="hero-stats">
+        <div><strong>01</strong><span>Ngày học</span></div>
+        <div><strong>30%</strong><span>Lý thuyết</span></div>
+        <div><strong>70%</strong><span>Thực hành</span></div>
+      </div>
+    </div>
+  </header>
+
+  <button class="floating-menu" id="floatingMenuBtn" aria-label="Mở mục lục">☰</button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head">
+      <div>
+        <strong>Mục lục</strong>
+        <small>Cuộn để học từng phần</small>
+      </div>
+      <button id="closeMenuBtn" aria-label="Đóng mục lục">×</button>
+    </div>
+    <nav id="toc">
+      <a href="#muc-tieu">Mục tiêu khóa học</a>
+      <a href="#lich-hoc">Lịch học 01 ngày</a>
+      <a href="#tong-quan">1. Hiểu đúng về LIVE</a>
+      <a href="#tai-khoan">2. Chuẩn bị tài khoản</a>
+      <a href="#setup">3. Setup góc livestream</a>
+      <a href="#san-pham">4. Chuẩn bị sản phẩm</a>
+      <a href="#kich-ban">5. Kịch bản livestream</a>
+      <a href="#giu-nguoi-xem">6. Giữ người xem</a>
+      <a href="#comment">7. Đọc và xử lý comment</a>
+      <a href="#ung-bien">8. Ứng biến tình huống</a>
+      <a href="#moderator">9. Vai trò Moderator</a>
+      <a href="#cta">10. CTA – Chốt hành động</a>
+      <a href="#ngon-tu">11. Ngôn từ rủi ro</a>
+      <a href="#cong-cu">12. Công cụ hỗ trợ</a>
+      <a href="#live-30">13. Kịch bản LIVE 30 phút</a>
+      <a href="#checklist">14. Checklist</a>
+      <a href="#sau-live">15. Sau livestream</a>
+      <a href="#thuc-hanh">16. Thực hành cuối khóa</a>
+    </nav>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <main>
+    <section class="section container" id="muc-tieu">
+      <div class="section-head">
+        <span class="section-number">00</span>
+        <div>
+          <p class="kicker">Khởi động</p>
+          <h2>Mục tiêu khóa học</h2>
+        </div>
+      </div>
+
+      <div class="grid cards-3">
+        <article class="card">
+          <div class="icon">🎥</div>
+          <h3>Tự LIVE được</h3>
+          <p>Tự setup, kiểm tra âm thanh, ánh sáng, camera và thực hiện một phiên LIVE hoàn chỉnh.</p>
+        </article>
+        <article class="card">
+          <div class="icon">💬</div>
+          <h3>Biết ứng biến</h3>
+          <p>Biết xử lý lúc ít người xem, không có comment, khách chê giá, hỏi khó hoặc comment tiêu cực.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🛡️</div>
+          <h3>Biết nói đúng</h3>
+          <p>Hiểu ngôn từ rủi ro, tránh tuyên bố quá mức, giá giả, công dụng chữa bệnh và dẫn khách ra ngoài nền tảng.</p>
+        </article>
+      </div>
+
+      <div class="callout success">
+        <strong>Mục tiêu cuối ngày:</strong>
+        Học viên có thể xây dựng kịch bản và thực hành LIVE 10–30 phút cho chính sản phẩm của HTX.
+      </div>
+    </section>
+
+    <section class="section alt" id="lich-hoc">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">01</span>
+          <div>
+            <p class="kicker">Lịch trình</p>
+            <h2>Học trong 01 ngày</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-col">
+            <h3>🌤 Buổi sáng</h3>
+            <div class="time-item"><time>08:00</time><span>Tổng quan TikTok và TikTok LIVE</span></div>
+            <div class="time-item"><time>08:30</time><span>Chuẩn bị tài khoản và gian hàng</span></div>
+            <div class="time-item"><time>09:15</time><span>Setup góc livestream</span></div>
+            <div class="time-item"><time>10:15</time><span>Kịch bản livestream</span></div>
+            <div class="time-item"><time>11:00</time><span>Thực hành LIVE thử 3 phút</span></div>
+          </div>
+          <div class="timeline-col">
+            <h3>🌇 Buổi chiều</h3>
+            <div class="time-item"><time>13:30</time><span>Kỹ năng Host và tương tác</span></div>
+            <div class="time-item"><time>14:15</time><span>Ứng biến và xử lý tình huống</span></div>
+            <div class="time-item"><time>15:15</time><span>Chính sách và ngôn từ rủi ro</span></div>
+            <div class="time-item"><time>16:00</time><span>Công cụ hỗ trợ LIVE</span></div>
+            <div class="time-item"><time>16:30</time><span>LIVE nhóm + đánh giá</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="tong-quan">
+      <div class="section-head">
+        <span class="section-number">02</span>
+        <div>
+          <p class="kicker">Tư duy nền tảng</p>
+          <h2>Hiểu đúng về TikTok Livestream</h2>
+        </div>
+      </div>
+
+      <div class="callout danger">
+        <strong>Không phải:</strong> Đưa sản phẩm lên → đọc tên → đọc giá → chờ khách mua.
+      </div>
+
+      <div class="flow">
+        <span>Thu hút</span><b>→</b>
+        <span>Tương tác</span><b>→</b>
+        <span>Trình diễn</span><b>→</b>
+        <span>Tạo niềm tin</span><b>→</b>
+        <span>Giải đáp</span><b>→</b>
+        <span>Hướng dẫn mua</span>
+      </div>
+
+      <h3>Lợi thế đặc biệt của HTX</h3>
+      <div class="grid cards-4">
+        <div class="mini-card">🌾<strong>Vùng nguyên liệu thật</strong></div>
+        <div class="mini-card">👨‍🌾<strong>Người sản xuất thật</strong></div>
+        <div class="mini-card">📦<strong>Sản phẩm thật</strong></div>
+        <div class="mini-card">📖<strong>Câu chuyện thật</strong></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="tai-khoan">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">03</span>
+          <div>
+            <p class="kicker">Trước khi bấm LIVE</p>
+            <h2>Chuẩn bị tài khoản và gian hàng</h2>
+          </div>
+        </div>
+
+        <div class="check-grid">
+          <label><input type="checkbox"> Ảnh đại diện rõ ràng</label>
+          <label><input type="checkbox"> Tên tài khoản dễ nhớ</label>
+          <label><input type="checkbox"> Tiểu sử có thông tin HTX</label>
+          <label><input type="checkbox"> Có video nền trước khi LIVE</label>
+          <label><input type="checkbox"> Sản phẩm đã lên TikTok Shop</label>
+          <label><input type="checkbox"> Giá và phân loại chính xác</label>
+          <label><input type="checkbox"> Kiểm tra tồn kho</label>
+          <label><input type="checkbox"> Kiểm tra voucher/ưu đãi</label>
+        </div>
+
+        <div class="callout info">
+          Khi nội dung có quảng bá sản phẩm/thương hiệu, hãy sử dụng thiết lập khai báo nội dung thương mại phù hợp theo chính sách của nền tảng.
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="setup">
+      <div class="section-head">
+        <span class="section-number">04</span>
+        <div>
+          <p class="kicker">Kỹ thuật cơ bản</p>
+          <h2>Setup góc Livestream</h2>
+        </div>
+      </div>
+
+      <div class="grid cards-3">
+        <article class="card">
+          <div class="icon">📱</div>
+          <h3>Thiết bị</h3>
+          <ul>
+            <li>01 smartphone</li>
+            <li>Tripod/kẹp điện thoại</li>
+            <li>Micro cài áo/không dây</li>
+            <li>Đèn LED hoặc ring light</li>
+            <li>Sạc dự phòng</li>
+            <li>Wifi + 4G/5G dự phòng</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon">💡</div>
+          <h3>Ánh sáng</h3>
+          <p>Đặt đèn hơi lệch 30–45°. Không đặt nguồn sáng mạnh phía sau host.</p>
+          <div class="setup-diagram">
+            <span>💡 Đèn</span>
+            <span>↘</span>
+            <span>🧑 Host</span>
+            <span>→</span>
+            <span>📱 Camera</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="icon">🎙️</div>
+          <h3>Âm thanh</h3>
+          <p>Âm thanh rõ thường quan trọng hơn hình quá đẹp. Luôn nghe thử trên điện thoại thứ hai trước LIVE.</p>
+        </article>
+      </div>
+
+      <div class="demo-box">
+        <h3>Khung hình nên thấy</h3>
+        <div class="frame-demo">
+          <div class="person">🙂</div>
+          <div class="product">📦 SẢN PHẨM</div>
+          <div class="hands">🤲</div>
+        </div>
+        <p><strong>HOST + TAY + SẢN PHẨM</strong></p>
+      </div>
+    </section>
+
+    <section class="section alt" id="san-pham">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">05</span>
+          <div>
+            <p class="kicker">Chuẩn bị nội dung bán</p>
+            <h2>Phân nhóm sản phẩm</h2>
+          </div>
+        </div>
+
+        <div class="grid cards-3">
+          <article class="card product-card">
+            <span class="tag">A</span>
+            <h3>Sản phẩm thu hút</h3>
+            <p>Dễ hiểu, dễ tiếp cận, giúp khách có lý do ở lại.</p>
+          </article>
+          <article class="card product-card">
+            <span class="tag">B</span>
+            <h3>Sản phẩm chủ lực</h3>
+            <p>Sản phẩm HTX muốn bán nhiều nhất trong phiên LIVE.</p>
+          </article>
+          <article class="card product-card">
+            <span class="tag">C</span>
+            <h3>Combo</h3>
+            <p>Tăng giá trị đơn hàng và tạo lựa chọn rõ ràng.</p>
+          </article>
+        </div>
+
+        <h3>Mỗi sản phẩm phải thuộc 7 thông tin</h3>
+        <div class="pill-list">
+          <span>Tên</span><span>Quy cách</span><span>Thành phần</span>
+          <span>Nguồn gốc</span><span>Đặc điểm</span><span>Giá</span><span>Cách dùng/bảo quản</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="kich-ban">
+      <div class="section-head">
+        <span class="section-number">06</span>
+        <div>
+          <p class="kicker">Cấu trúc nói</p>
+          <h2>Công thức kịch bản Livestream</h2>
+        </div>
+      </div>
+
+      <div class="formula">
+        <div><b>H</b><span>Hook</span><small>Thu hút</small></div>
+        <div><b>N</b><span>Need</span><small>Nhu cầu</small></div>
+        <div><b>S</b><span>Solution</span><small>Giải pháp</small></div>
+        <div><b>D</b><span>Demo</span><small>Trình diễn</small></div>
+        <div><b>T</b><span>Trust</span><small>Niềm tin</small></div>
+        <div><b>U</b><span>Urgency</span><small>Lý do mua ngay</small></div>
+        <div><b>C</b><span>CTA</span><small>Hành động</small></div>
+      </div>
+
+      <div class="compare">
+        <div class="bad">
+          <h3>❌ Mở đầu yếu</h3>
+          <blockquote>“Xin chào mọi người, hôm nay HTX chúng tôi livestream bán hàng...”</blockquote>
+        </div>
+        <div class="good">
+          <h3>✅ Mở đầu tốt hơn</h3>
+          <blockquote>“Anh chị nào thường mua tôm khô nhưng chưa biết cách quan sát sản phẩm thì ở lại khoảng 2 phút, tôi mở một gói thật để anh chị xem.”</blockquote>
+        </div>
+      </div>
+
+      <h3>Công thức giới thiệu sản phẩm</h3>
+      <div class="flow compact">
+        <span>Tên</span><b>→</b><span>Nguồn gốc</span><b>→</b><span>Đặc điểm</span><b>→</b>
+        <span>Quy cách</span><b>→</b><span>Cách dùng</span><b>→</b><span>Giá</span><b>→</b><span>CTA</span>
+      </div>
+    </section>
+
+    <section class="section alt" id="giu-nguoi-xem">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">07</span>
+          <div>
+            <p class="kicker">Retention</p>
+            <h2>Kỹ năng giữ người xem</h2>
+          </div>
+        </div>
+
+        <div class="quote-grid">
+          <blockquote>“Một lát nữa tôi sẽ mở loại 500 gram để so sánh.”</blockquote>
+          <blockquote>“Khoảng vài phút nữa tôi cân thử trực tiếp.”</blockquote>
+          <blockquote>“Ai đang phân vân giữa hai loại thì ở lại, tôi đặt hai gói cạnh nhau.”</blockquote>
+        </div>
+
+        <div class="callout warning">
+          <strong>Nguyên tắc:</strong> Đừng kể hết tất cả trong 1 phút đầu. Cứ vài phút lại tạo một lý do mới để khách tiếp tục ở lại.
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="comment">
+      <div class="section-head">
+        <span class="section-number">08</span>
+        <div>
+          <p class="kicker">Tương tác</p>
+          <h2>Đọc và xử lý Comment</h2>
+        </div>
+      </div>
+
+      <div class="compare">
+        <div class="bad">
+          <h3>❌ Chỉ đọc tên</h3>
+          <blockquote>“Chào chị Lan.”</blockquote>
+        </div>
+        <div class="good">
+          <h3>✅ Biến comment thành nội dung</h3>
+          <blockquote>“Chị Lan hỏi gói này bao nhiêu gram đúng không ạ? Tôi cầm ngay gói thật cho chị xem...”</blockquote>
+        </div>
+      </div>
+
+      <h3>20 câu “cứu Host” khi bí</h3>
+      <div class="grid rescue-grid">
+        <button class="rescue">Anh chị muốn xem sản phẩm nào?</button>
+        <button class="rescue">Ai muốn xem cận cảnh?</button>
+        <button class="rescue">Ai muốn tôi mở gói?</button>
+        <button class="rescue">Anh chị thích gói nhỏ hay lớn?</button>
+        <button class="rescue">Mua dùng hay làm quà?</button>
+        <button class="rescue">Ai muốn xem bao bì?</button>
+        <button class="rescue">Ai muốn xem bên trong?</button>
+        <button class="rescue">Tôi cân thử nhé?</button>
+        <button class="rescue">Tôi đặt hai loại cạnh nhau nhé?</button>
+        <button class="rescue">Ai muốn xem cách bảo quản?</button>
+        <button class="rescue">Có ai lần đầu biết tới HTX không?</button>
+        <button class="rescue">Anh chị đang xem từ tỉnh/thành nào?</button>
+        <button class="rescue">Ai muốn xem quy trình?</button>
+        <button class="rescue">Tôi giới thiệu lại cho người mới nhé?</button>
+        <button class="rescue">Anh chị đang phân vân điều gì?</button>
+        <button class="rescue">Ai muốn xem loại lớn hơn?</button>
+        <button class="rescue">Có câu hỏi về quy cách không?</button>
+        <button class="rescue">Có câu hỏi về cách dùng không?</button>
+        <button class="rescue">Anh chị muốn xem sản phẩm tiếp theo?</button>
+        <button class="rescue">Tôi demo thêm một lần nhé?</button>
+      </div>
+    </section>
+
+    <section class="section alt" id="ung-bien">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">09</span>
+          <div>
+            <p class="kicker">Phản xạ Host</p>
+            <h2>Ứng biến khi Livestream</h2>
+          </div>
+        </div>
+
+        <div class="scenario-generator">
+          <div>
+            <p class="kicker">Thực hành ngẫu nhiên</p>
+            <h3 id="scenarioText">Nhấn nút để nhận một tình huống.</h3>
+          </div>
+          <button class="btn primary" id="randomScenarioBtn">🎲 Tạo tình huống</button>
+        </div>
+
+        <div class="accordion" id="scenarioAccordion">
+          <details open>
+            <summary>Không có người xem</summary>
+            <p>Không than “Sao không có ai vậy?”. Tiếp tục nói như đang có khách mới vào: <em>“Anh chị mới vào LIVE, tôi đang cầm trên tay sản phẩm...”</em></p>
+          </details>
+          <details>
+            <summary>Không có comment</summary>
+            <p>Chủ động tạo câu hỏi: <em>“Nếu là anh chị thì mình thích gói 250 gram hay 500 gram?”</em></p>
+          </details>
+          <details>
+            <summary>Quên kịch bản</summary>
+            <p>Dùng 5W1H: What, Who, Where, When, Why, How.</p>
+          </details>
+          <details>
+            <summary>Khách nói “mắc quá”</summary>
+            <p>Không tranh luận. Cho khách xem rõ quy cách, trọng lượng, đặc điểm và sản phẩm thực tế để so sánh cùng loại.</p>
+          </details>
+          <details>
+            <summary>Khách nói nơi khác rẻ hơn</summary>
+            <p>Không công kích đối thủ. Tập trung giải thích sản phẩm của HTX và khuyến nghị khách so sánh đúng cùng quy cách.</p>
+          </details>
+          <details>
+            <summary>Không biết câu trả lời</summary>
+            <p>Không đoán. Nói: <em>“Thông tin này em muốn kiểm tra lại để trả lời chính xác cho anh/chị.”</em></p>
+          </details>
+          <details>
+            <summary>Comment tiêu cực</summary>
+            <p>Không tranh cãi. Ghi nhận và chuyển về sản phẩm: <em>“Em xin phép cho mọi người xem trực tiếp sản phẩm thực tế để tự đánh giá.”</em></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="moderator">
+      <div class="section-head">
+        <span class="section-number">10</span>
+        <div>
+          <p class="kicker">Nhân sự</p>
+          <h2>Phân vai khi LIVE</h2>
+        </div>
+      </div>
+
+      <div class="grid cards-3">
+        <article class="card role">
+          <div class="icon">🎤</div>
+          <h3>HOST</h3>
+          <p>Nói, tương tác, demo, dẫn dắt nội dung và giữ nhịp phiên LIVE.</p>
+        </article>
+        <article class="card role">
+          <div class="icon">💬</div>
+          <h3>MODERATOR</h3>
+          <p>Đọc comment, nhắc câu hỏi, theo dõi phản hồi và hỗ trợ quản lý tương tác.</p>
+        </article>
+        <article class="card role">
+          <div class="icon">🛠️</div>
+          <h3>KỸ THUẬT</h3>
+          <p>Kiểm tra mạng, âm thanh, hình ảnh, sản phẩm, giá và tồn kho.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="cta">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">11</span>
+          <div>
+            <p class="kicker">Chuyển đổi</p>
+            <h2>CTA – Hướng dẫn khách hành động</h2>
+          </div>
+        </div>
+
+        <div class="quote-grid">
+          <blockquote>“Anh chị muốn xem đúng sản phẩm tôi đang cầm thì bấm vào sản phẩm đang được ghim.”</blockquote>
+          <blockquote>“Anh chị xem kỹ phân loại trước khi đặt giúp em.”</blockquote>
+          <blockquote>“Nếu chưa rõ sản phẩm nào phù hợp thì hỏi ngay trên LIVE.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="ngon-tu">
+      <div class="section-head">
+        <span class="section-number">12</span>
+        <div>
+          <p class="kicker">Tuân thủ nền tảng</p>
+          <h2>Ngôn từ rủi ro và cách diễn đạt phù hợp</h2>
+        </div>
+      </div>
+
+      <div class="callout danger">
+        <strong>Quan trọng:</strong> Không nên hiểu TikTok có một “danh sách từ cấm cố định” áp dụng cho mọi LIVE. Nền tảng đánh giá nội dung, ngữ cảnh và hành vi tổng thể.
+      </div>
+
+      <div class="policy-note">
+        <h3>Nguyên tắc sử dụng bảng dưới đây</h3>
+        <p>Đây là bảng <strong>“cụm từ rủi ro → cách nói đúng hơn”</strong>, không phải bảng “từ thay thế để né kiểm duyệt”. Nếu hành vi bị cấm thì đổi từ vẫn không làm hành vi đó trở nên hợp lệ.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="risk-table">
+          <thead>
+            <tr>
+              <th>Nhóm rủi ro</th>
+              <th>❌ Không nên nói tùy tiện</th>
+              <th>✅ Nên diễn đạt</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tuyên bố tuyệt đối</td>
+              <td>100% hiệu quả; chắc chắn hiệu quả; đảm bảo tuyệt đối; ai dùng cũng tốt</td>
+              <td>Nêu đặc điểm có căn cứ; cho khách xem sản phẩm thực tế; không cam kết kết quả tuyệt đối.</td>
+            </tr>
+            <tr>
+              <td>Số 1 / tốt nhất</td>
+              <td>Tốt nhất Việt Nam; số 1 Việt Nam; ngon nhất; rẻ nhất TikTok</td>
+              <td>“Đây là dòng sản phẩm chủ lực”; “Điểm khác biệt của sản phẩm là...”</td>
+            </tr>
+            <tr>
+              <td>Chữa bệnh</td>
+              <td>Chữa; trị; đặc trị; khỏi bệnh; dứt điểm; thay thuốc</td>
+              <td>Chỉ nói đúng thành phần, quy cách, cách dùng và thông tin được phép công bố.</td>
+            </tr>
+            <tr>
+              <td>Giảm cân</td>
+              <td>Giảm cân nhanh; đốt mỡ; tan mỡ; uống là xuống ký; giảm 5 kg/tuần</td>
+              <td>Với thực phẩm thông thường, tập trung mô tả thành phần, khẩu vị, nguồn gốc, quy cách.</td>
+            </tr>
+            <tr>
+              <td>Giá/khuyến mãi giả</td>
+              <td>Chỉ còn 1 phút; còn đúng 2 hộp; giá này chỉ hôm nay — nếu không đúng</td>
+              <td>“Giá hiện tại hiển thị tại sản phẩm đang ghim”; chỉ nói tồn kho/ưu đãi khi có thật.</td>
+            </tr>
+            <tr>
+              <td>Dẫn khách ra ngoài</td>
+              <td>Cho xin SĐT; kết bạn Zalo; qua Facebook mua; chuyển khoản trực tiếp; vào website đặt</td>
+              <td>“Anh/chị đặt hàng trực tiếp trên TikTok Shop”; dùng chức năng của TikTok/TikTok Shop.</td>
+            </tr>
+            <tr>
+              <td>Đả kích đối thủ</td>
+              <td>Shop kia hàng giả; bên kia dở; chỉ shop tôi hàng thật</td>
+              <td>“Em xin phép chỉ giới thiệu sản phẩm của HTX để anh/chị tự so sánh.”</td>
+            </tr>
+            <tr>
+              <td>Quà tặng giả</td>
+              <td>Ai đặt cũng được tặng; 100% trúng quà — nếu chương trình không tồn tại</td>
+              <td>Nêu đúng điều kiện quà tặng/ưu đãi đang hiển thị trên LIVE/TikTok Shop.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>10 nguyên tắc ngôn từ an toàn</h3>
+      <ol class="principles">
+        <li>Không nói điều mình không chứng minh được.</li>
+        <li>Không tự tạo công dụng.</li>
+        <li>Không cam kết kết quả tuyệt đối.</li>
+        <li>Không giả khuyến mãi.</li>
+        <li>Không giả số lượng tồn kho.</li>
+        <li>Không công kích đối thủ.</li>
+        <li>Không dẫn khách ra ngoài TikTok Shop để hoàn tất giao dịch.</li>
+        <li>Không dùng từ khác để che giấu một hành vi vốn bị cấm.</li>
+        <li>Không đoán thông tin khi khách hỏi.</li>
+        <li>Ưu tiên sự thật + sản phẩm thật + thông tin có căn cứ.</li>
+      </ol>
+    </section>
+
+    <section class="section alt" id="cong-cu">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">13</span>
+          <div>
+            <p class="kicker">Bộ công cụ</p>
+            <h2>Công cụ hỗ trợ Livestream</h2>
+          </div>
+        </div>
+
+        <div class="grid tools-grid">
+          <article class="tool"><div>🎵</div><h3>TikTok</h3><p>LIVE, tương tác, comment, sản phẩm và đơn hàng.</p></article>
+          <article class="tool"><div>🛒</div><h3>TikTok Shop</h3><p>Sản phẩm, giá, tồn kho, voucher, vận chuyển.</p></article>
+          <article class="tool"><div>🖥️</div><h3>LIVE Manager</h3><p>Hỗ trợ quản lý LIVE trên máy tính.</p></article>
+          <article class="tool"><div>🎬</div><h3>OBS</h3><p>Nhiều camera, logo, chuyển cảnh, overlay.</p></article>
+          <article class="tool"><div>🎨</div><h3>Canva</h3><p>Background, poster, thumbnail, bảng giới thiệu.</p></article>
+          <article class="tool"><div>✂️</div><h3>CapCut</h3><p>Cắt đoạn LIVE hay thành video ngắn.</p></article>
+          <article class="tool"><div>🤖</div><h3>ChatGPT / Gemini</h3><p>Hook, FAQ, kịch bản, tình huống, caption.</p></article>
+          <article class="tool"><div>📊</div><h3>Excel / Sheets</h3><p>Giá, tồn kho, USP, FAQ và combo.</p></article>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-head">
+            <h3>Prompt mẫu cho AI</h3>
+            <button id="copyPromptBtn" class="btn small">Sao chép</button>
+          </div>
+          <pre id="promptText">Bạn là chuyên gia livestream TikTok.
+Tôi là HTX sản xuất [TÊN SẢN PHẨM].
+Khách hàng mục tiêu: [MÔ TẢ].
+Hãy xây dựng kịch bản livestream 45 phút gồm:
+- 10 câu hook;
+- câu chuyện HTX;
+- giới thiệu sản phẩm;
+- demo;
+- 15 câu hỏi khách thường hỏi;
+- xử lý phản đối về giá;
+- CTA;
+- 10 tình huống bất ngờ.
+Chỉ sử dụng thông tin tôi cung cấp.
+Không tự tạo công dụng, chứng nhận hoặc tuyên bố sức khỏe.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="live-30">
+      <div class="section-head">
+        <span class="section-number">14</span>
+        <div>
+          <p class="kicker">Thực hành cấu trúc</p>
+          <h2>Kịch bản LIVE 30 phút</h2>
+        </div>
+      </div>
+
+      <div class="live-plan">
+        <div><time>00–03</time><strong>HOOK</strong><span>Thu hút người mới</span></div>
+        <div><time>03–06</time><strong>Câu chuyện HTX</strong><span>Tạo niềm tin</span></div>
+        <div><time>06–10</time><strong>Sản phẩm 1</strong><span>Giới thiệu rõ</span></div>
+        <div><time>10–13</time><strong>Demo</strong><span>Cho xem thật</span></div>
+        <div><time>13–15</time><strong>Q&A</strong><span>Đọc comment</span></div>
+        <div><time>15–19</time><strong>Sản phẩm 2</strong><span>Tạo lựa chọn</span></div>
+        <div><time>19–22</time><strong>So sánh</strong><span>Giúp khách quyết định</span></div>
+        <div><time>22–25</time><strong>Combo</strong><span>Tăng giá trị đơn</span></div>
+        <div><time>25–28</time><strong>FAQ</strong><span>Gỡ thắc mắc</span></div>
+        <div><time>28–30</time><strong>CTA + recap</strong><span>Hướng dẫn hành động</span></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="checklist">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">15</span>
+          <div>
+            <p class="kicker">Kiểm soát chất lượng</p>
+            <h2>Checklist trước và trong LIVE</h2>
+          </div>
+        </div>
+
+        <div class="grid cards-2">
+          <div class="check-panel">
+            <h3>Trước LIVE</h3>
+            <label><input type="checkbox"> Pin điện thoại</label>
+            <label><input type="checkbox"> Sạc dự phòng</label>
+            <label><input type="checkbox"> Wifi + 4G/5G</label>
+            <label><input type="checkbox"> Camera sạch</label>
+            <label><input type="checkbox"> Micro</label>
+            <label><input type="checkbox"> Ánh sáng</label>
+            <label><input type="checkbox"> Background</label>
+            <label><input type="checkbox"> Sản phẩm demo</label>
+            <label><input type="checkbox"> Giá và tồn kho</label>
+            <label><input type="checkbox"> FAQ + kịch bản</label>
+            <label><input type="checkbox"> Moderator</label>
+            <label><input type="checkbox"> Tắt thông báo điện thoại</label>
+          </div>
+
+          <div class="check-panel">
+            <h3>Trong LIVE</h3>
+            <label><input type="checkbox"> Nhìn camera</label>
+            <label><input type="checkbox"> Nói rõ, không quá nhanh</label>
+            <label><input type="checkbox"> Cầm sản phẩm gần camera</label>
+            <label><input type="checkbox"> Đọc comment</label>
+            <label><input type="checkbox"> Chủ động đặt câu hỏi</label>
+            <label><input type="checkbox"> Demo</label>
+            <label><input type="checkbox"> Nhắc tên sản phẩm</label>
+            <label><input type="checkbox"> CTA rõ ràng</label>
+            <label><input type="checkbox"> Không tranh cãi</label>
+            <label><input type="checkbox"> Không tự tạo công dụng</label>
+            <label><input type="checkbox"> Không giả khuyến mãi</label>
+            <label><input type="checkbox"> Không dẫn khách ra ngoài</label>
+          </div>
+        </div>
+
+        <div class="check-progress">
+          <span>Tiến độ checklist</span>
+          <strong id="checkPercent">0%</strong>
+          <div class="bar"><i id="checkBar"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="sau-live">
+      <div class="section-head">
+        <span class="section-number">16</span>
+        <div>
+          <p class="kicker">Tối ưu sau phiên</p>
+          <h2>Sau Livestream cần ghi lại gì?</h2>
+        </div>
+      </div>
+
+      <div class="metrics">
+        <div>⏱️<span>Thời gian LIVE</span></div>
+        <div>👀<span>Số người xem</span></div>
+        <div>💬<span>Comment</span></div>
+        <div>🛍️<span>Sản phẩm quan tâm</span></div>
+        <div>📦<span>Đơn hàng</span></div>
+        <div>💰<span>Doanh thu</span></div>
+        <div>❓<span>Câu hỏi thường gặp</span></div>
+        <div>📈<span>Thời điểm đông người</span></div>
+        <div>🎤<span>Lỗi của Host</span></div>
+        <div>🛠️<span>Lỗi kỹ thuật</span></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="thuc-hanh">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">17</span>
+          <div>
+            <p class="kicker">Bài cuối khóa</p>
+            <h2>Livestream giả lập 10 phút</h2>
+          </div>
+        </div>
+
+        <div class="grid cards-4">
+          <div class="mini-card">🎤<strong>01 Host</strong></div>
+          <div class="mini-card">💬<strong>01 Moderator</strong></div>
+          <div class="mini-card">🛠️<strong>01 Kỹ thuật</strong></div>
+          <div class="mini-card">🧑‍💼<strong>01 Khách hàng</strong></div>
+        </div>
+
+        <div class="practice-list">
+          <h3>Bắt buộc có</h3>
+          <ol>
+            <li>Hook.</li>
+            <li>Giới thiệu sản phẩm.</li>
+            <li>Demo.</li>
+            <li>Đọc comment.</li>
+            <li>Trả lời câu hỏi.</li>
+            <li>Khách chê giá.</li>
+            <li>Comment tiêu cực.</li>
+            <li>CTA.</li>
+          </ol>
+        </div>
+
+        <h3>Thang điểm</h3>
+        <div class="score-grid">
+          <div><span>Setup</span><b>10</b></div>
+          <div><span>Hình ảnh</span><b>5</b></div>
+          <div><span>Âm thanh</span><b>5</b></div>
+          <div><span>Hook</span><b>10</b></div>
+          <div><span>Kiến thức SP</span><b>15</b></div>
+          <div><span>Demo</span><b>15</b></div>
+          <div><span>Tương tác</span><b>15</b></div>
+          <div><span>Ứng biến</span><b>15</b></div>
+          <div><span>CTA</span><b>5</b></div>
+          <div><span>Tuân thủ</span><b>5</b></div>
+        </div>
+
+        <div class="final-message">
+          <p>SẢN PHẨM THẬT + NGƯỜI THẬT + CÂU CHUYỆN THẬT + DEMO THẬT</p>
+          <h2>= NIỀM TIN + ĐƠN HÀNG</h2>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Tài liệu tập huấn TikTok LIVE dành cho HTX</strong></p>
+      <p>Nguyên tắc: Nói đúng • Có căn cứ • Không gây hiểu lầm • Không “né” chính sách.</p>
+      <a href="#top">↑ Về đầu trang</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Đã sao chép!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
